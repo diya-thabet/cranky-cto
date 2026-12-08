@@ -1,0 +1,4 @@
+{
+  "required_checks": [],
+  "sensitive_patterns": [".github/workflows/*", ".github/CODEOWNERS", "tools/ci/*", "deploy/*", "*/Migrations/*", "*/migrations/*"]
+}
